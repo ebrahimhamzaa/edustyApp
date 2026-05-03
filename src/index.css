@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+@import "tailwindcss";
+
+@theme{
+    /* colors */
+    --color-primary: #212ea0;
+    --color-secondary: #000f38;
+
+
+    /* fonts */
+    --main-font: "Outfit", sans-serif;
+
+}
+@layer base{
+    body{
+        background-color: #f5f5f5;
+        font-family: var(--main-font);
+        height: 3000px;
+        
+    }
+      html {
+    scroll-behavior: smooth;
+  }
+
+}
+
+@layer components {
+    .container-app{
+        @apply px-4 sm:px-12 lg:px-24 xl:px-40
+
+    }
+}
